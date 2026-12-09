@@ -58,6 +58,10 @@ The core schema covers site settings, launchers, releases, assets, tutorials, vi
 
 The application uses CSRF protection for forms, admin authentication and authorization, origin checks for admin mutations, output escaping, validation for links and remote images, and spam controls for comments and contact submissions.
 
+## Credits
+
+Made by HF Plays (Hilmi Fauzan).
+
 ## License
 
 This project is licensed under the Apache-2.0 license.
