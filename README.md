@@ -1,5 +1,7 @@
 # HF VI
 
+**Website:** [vi.hfplays.com](https://vi.hfplays.com)
+
 HF VI is a launcher project catalog with documentation, release information, and community features. It provides public pages for discovering launcher projects and guides, along with an administration area for managing content and site settings.
 
 ## About
