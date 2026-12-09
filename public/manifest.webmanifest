@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "HF VI",
+  "short_name": "HF VI",
+  "description": "Explore launcher projects, verified releases, and documentation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0C11",
+  "theme_color": "#0B0C11",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/hf-vi.svg?v=3",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
